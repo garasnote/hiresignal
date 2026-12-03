@@ -3784,6 +3784,120 @@
     ]
    ],
    "boards": 1200
+  },
+  {
+   "date": "2026-12-03",
+   "scope": "panel",
+   "landed": 28104,
+   "kept": 26983,
+   "companies": 1070,
+   "remote_pct": 7.3,
+   "junior": 638,
+   "body_date": 21840,
+   "dated": 22594,
+   "ats": [
+    [
+     "greenhouse",
+     5743
+    ],
+    [
+     "lever",
+     4743
+    ],
+    [
+     "ashby",
+     3908
+    ],
+    [
+     "workable",
+     3362
+    ],
+    [
+     "recruitee",
+     2745
+    ],
+    [
+     "workday",
+     2711
+    ],
+    [
+     "personio",
+     2094
+    ],
+    [
+     "rippling",
+     1677
+    ]
+   ],
+   "countries": [
+    [
+     "United States",
+     9557
+    ],
+    [
+     "unknown",
+     8994
+    ],
+    [
+     "Germany",
+     976
+    ],
+    [
+     "Netherlands",
+     683
+    ],
+    [
+     "United Kingdom",
+     653
+    ],
+    [
+     "India",
+     530
+    ],
+    [
+     "France",
+     386
+    ],
+    [
+     "Canada",
+     341
+    ]
+   ],
+   "roles": [
+    [
+     "other",
+     10313
+    ],
+    [
+     "engineering",
+     4091
+    ],
+    [
+     "healthcare",
+     2018
+    ],
+    [
+     "sales",
+     1912
+    ],
+    [
+     "data / ML",
+     1782
+    ],
+    [
+     "operations",
+     1247
+    ],
+    [
+     "marketing",
+     722
+    ],
+    [
+     "analytics",
+     689
+    ]
+   ],
+   "boards": 1200
   }
  ]
 }
