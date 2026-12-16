@@ -118,102 +118,104 @@
 <rect x="48.0" y="856.0" width="1104.0" height="160.0" rx="10" fill="#1f1633" stroke="#362d59"/>
 <text x="70" y="888" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#bdb8c0" font-weight="600" text-anchor="start" letter-spacing="1.4">POSTINGS OVER TIME</text>
 <text x="1130" y="888" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#bdb8c0" font-weight="400" text-anchor="end">fixed 1200-board panel</text>
-<polyline fill="none" stroke="#c2ef4e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,930.0 93.6,926.6 117.1,946.8 140.7,927.1 164.2,927.4 187.8,928.1 211.3,929.1 234.9,927.7 258.4,926.8 282.0,927.6 305.6,932.1 329.1,927.9 352.7,927.9 376.2,933.0 399.8,947.9 423.3,932.5 446.9,933.5 470.4,935.2 494.0,946.0 517.6,934.3 541.1,934.5 564.7,933.6 588.2,933.5 611.8,935.0 635.3,933.7 658.9,933.1 682.4,933.2 706.0,933.0 729.6,933.3 753.1,933.2 776.7,935.4 800.2,933.8 823.8,948.3 847.3,934.8 870.9,938.8 894.4,935.5 918.0,943.3 941.6,936.2 965.1,942.0 988.7,947.9 1012.2,953.1 1035.8,952.7 1059.3,952.6 1082.9,953.5 1106.4,953.6 1130.0,955.4"/>
+<polyline fill="none" stroke="#c2ef4e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="70.0,930.0 93.0,926.6 116.1,946.8 139.1,927.1 162.2,927.4 185.2,928.1 208.3,929.1 231.3,927.7 254.3,926.8 277.4,927.6 300.4,932.1 323.5,927.9 346.5,927.9 369.6,933.0 392.6,947.9 415.7,932.5 438.7,933.5 461.7,935.2 484.8,946.0 507.8,934.3 530.9,934.5 553.9,933.6 577.0,933.5 600.0,935.0 623.0,933.7 646.1,933.1 669.1,933.2 692.2,933.0 715.2,933.3 738.3,933.2 761.3,935.4 784.3,933.8 807.4,948.3 830.4,934.8 853.5,938.8 876.5,935.5 899.6,943.3 922.6,936.2 945.7,942.0 968.7,947.9 991.7,953.1 1014.8,952.7 1037.8,952.6 1060.9,953.5 1083.9,953.6 1107.0,955.4 1130.0,939.6"/>
 <circle cx="70.0" cy="930.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
 <text x="70.0" y="915.9626252783964" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,585</text>
-<circle cx="93.6" cy="926.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="93.55555555555556" y="912.625" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">28,002</text>
-<circle cx="117.1" cy="946.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="117.11111111111111" y="932.8428452115813" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,476</text>
-<circle cx="140.7" cy="927.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="140.66666666666669" y="913.1372494432071" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,938</text>
-<circle cx="164.2" cy="927.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="164.22222222222223" y="913.4093819599109" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,904</text>
-<circle cx="187.8" cy="928.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="187.77777777777777" y="914.1217288418708" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,815</text>
-<circle cx="211.3" cy="929.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="211.33333333333334" y="915.0821965478842" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,695</text>
-<circle cx="234.9" cy="927.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="234.88888888888889" y="913.6735105790646" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,871</text>
-<circle cx="258.4" cy="926.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="258.44444444444446" y="912.8170935412027" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,978</text>
-<circle cx="282.0" cy="927.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="282.0" y="913.633491091314" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,876</text>
-<circle cx="305.6" cy="932.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="305.55555555555554" y="918.0996659242762" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,318</text>
-<circle cx="329.1" cy="927.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="329.1111111111111" y="913.9296353006681" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,839</text>
-<circle cx="352.7" cy="927.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="352.6666666666667" y="913.8816119153674" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,845</text>
-<circle cx="376.2" cy="933.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="376.22222222222223" y="919.0121102449889" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,204</text>
-<circle cx="399.8" cy="947.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="399.77777777777777" y="933.8593402004454" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,349</text>
-<circle cx="423.3" cy="932.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="423.3333333333333" y="918.4918569042317" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,269</text>
-<circle cx="446.9" cy="933.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="446.8888888888889" y="919.5323635857461" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,139</text>
-<circle cx="470.4" cy="935.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="470.44444444444446" y="921.2051781737193" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,930</text>
-<circle cx="494.0" cy="946.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="494.0" y="932.0104398663697" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,580</text>
-<circle cx="517.6" cy="934.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="517.5555555555555" y="920.3407572383073" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,038</text>
-<circle cx="541.1" cy="934.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="541.1111111111111" y="920.4528118040089" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,024</text>
-<circle cx="564.7" cy="933.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="564.6666666666667" y="919.5563752783964" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,136</text>
-<circle cx="588.2" cy="933.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="588.2222222222222" y="919.5483713808463" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,137</text>
-<circle cx="611.8" cy="935.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="611.7777777777778" y="920.9570573496659" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,961</text>
-<circle cx="635.3" cy="933.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="635.3333333333334" y="919.7004454342984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,118</text>
-<circle cx="658.9" cy="933.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="658.8888888888889" y="919.1241648106904" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,190</text>
-<circle cx="682.4" cy="933.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="682.4444444444445" y="919.2202115812918" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,178</text>
-<circle cx="706.0" cy="933.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="706.0" y="919.0441258351893" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,200</text>
-<circle cx="729.6" cy="933.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="729.5555555555555" y="919.3322661469933" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,164</text>
-<circle cx="753.1" cy="933.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="753.1111111111111" y="919.2122076837417" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,179</text>
-<circle cx="776.7" cy="935.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="776.6666666666666" y="921.3812639198218" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,908</text>
-<circle cx="800.2" cy="933.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="800.2222222222222" y="919.8365116926503" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,101</text>
-<circle cx="823.8" cy="948.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="823.7777777777778" y="934.3235662583519" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,291</text>
-<circle cx="847.3" cy="934.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="847.3333333333334" y="920.7809716035634" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,983</text>
-<circle cx="870.9" cy="938.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="870.8888888888889" y="924.8069320712694" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,480</text>
-<circle cx="894.4" cy="935.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="894.4444444444445" y="921.469306792873" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,897</text>
-<circle cx="918.0" cy="943.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="918.0" y="929.2731069042317" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,922</text>
-<circle cx="941.6" cy="936.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="941.5555555555555" y="922.2056653674833" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,805</text>
-<circle cx="965.1" cy="942.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="965.1111111111111" y="927.9684716035634" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,085</text>
-<circle cx="988.7" cy="947.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="988.6666666666666" y="933.9473830734967" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,338</text>
-<circle cx="1012.2" cy="953.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1012.2222222222222" y="939.1098969933184" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,693</text>
-<circle cx="1035.8" cy="952.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1035.7777777777778" y="938.6616787305122" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,749</text>
-<circle cx="1059.3" cy="952.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1059.3333333333335" y="938.6056514476614" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,756</text>
-<circle cx="1082.9" cy="953.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1082.888888888889" y="939.4620684855234" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,649</text>
-<circle cx="1106.4" cy="953.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1106.4444444444443" y="939.5501113585747" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,638</text>
-<circle cx="1130.0" cy="955.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
-<text x="1130.0" y="941.375" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,410</text>
+<circle cx="93.0" cy="926.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="93.04347826086956" y="912.625" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">28,002</text>
+<circle cx="116.1" cy="946.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="116.08695652173913" y="932.8428452115813" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,476</text>
+<circle cx="139.1" cy="927.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="139.1304347826087" y="913.1372494432071" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,938</text>
+<circle cx="162.2" cy="927.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="162.17391304347825" y="913.4093819599109" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,904</text>
+<circle cx="185.2" cy="928.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="185.2173913043478" y="914.1217288418708" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,815</text>
+<circle cx="208.3" cy="929.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="208.2608695652174" y="915.0821965478842" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,695</text>
+<circle cx="231.3" cy="927.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="231.30434782608697" y="913.6735105790646" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,871</text>
+<circle cx="254.3" cy="926.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="254.34782608695653" y="912.8170935412027" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,978</text>
+<circle cx="277.4" cy="927.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="277.3913043478261" y="913.633491091314" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,876</text>
+<circle cx="300.4" cy="932.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="300.4347826086956" y="918.0996659242762" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,318</text>
+<circle cx="323.5" cy="927.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="323.47826086956525" y="913.9296353006681" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,839</text>
+<circle cx="346.5" cy="927.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="346.5217391304348" y="913.8816119153674" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,845</text>
+<circle cx="369.6" cy="933.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="369.5652173913044" y="919.0121102449889" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,204</text>
+<circle cx="392.6" cy="947.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="392.60869565217394" y="933.8593402004454" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,349</text>
+<circle cx="415.7" cy="932.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="415.6521739130435" y="918.4918569042317" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,269</text>
+<circle cx="438.7" cy="933.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="438.69565217391306" y="919.5323635857461" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,139</text>
+<circle cx="461.7" cy="935.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="461.7391304347826" y="921.2051781737193" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,930</text>
+<circle cx="484.8" cy="946.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="484.7826086956522" y="932.0104398663697" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,580</text>
+<circle cx="507.8" cy="934.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="507.82608695652175" y="920.3407572383073" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,038</text>
+<circle cx="530.9" cy="934.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="530.8695652173913" y="920.4528118040089" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,024</text>
+<circle cx="553.9" cy="933.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="553.9130434782609" y="919.5563752783964" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,136</text>
+<circle cx="577.0" cy="933.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="576.9565217391305" y="919.5483713808463" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,137</text>
+<circle cx="600.0" cy="935.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="600.0" y="920.9570573496659" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,961</text>
+<circle cx="623.0" cy="933.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="623.0434782608696" y="919.7004454342984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,118</text>
+<circle cx="646.1" cy="933.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="646.0869565217391" y="919.1241648106904" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,190</text>
+<circle cx="669.1" cy="933.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="669.1304347826087" y="919.2202115812918" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,178</text>
+<circle cx="692.2" cy="933.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="692.1739130434783" y="919.0441258351893" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,200</text>
+<circle cx="715.2" cy="933.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="715.2173913043479" y="919.3322661469933" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,164</text>
+<circle cx="738.3" cy="933.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="738.2608695652174" y="919.2122076837417" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,179</text>
+<circle cx="761.3" cy="935.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="761.304347826087" y="921.3812639198218" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,908</text>
+<circle cx="784.3" cy="933.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="784.3478260869565" y="919.8365116926503" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">27,101</text>
+<circle cx="807.4" cy="948.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="807.3913043478261" y="934.3235662583519" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,291</text>
+<circle cx="830.4" cy="934.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="830.4347826086956" y="920.7809716035634" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,983</text>
+<circle cx="853.5" cy="938.8" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="853.4782608695652" y="924.8069320712694" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,480</text>
+<circle cx="876.5" cy="935.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="876.5217391304348" y="921.469306792873" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,897</text>
+<circle cx="899.6" cy="943.3" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="899.5652173913044" y="929.2731069042317" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,922</text>
+<circle cx="922.6" cy="936.2" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="922.6086956521739" y="922.2056653674833" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,805</text>
+<circle cx="945.7" cy="942.0" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="945.6521739130435" y="927.9684716035634" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,085</text>
+<circle cx="968.7" cy="947.9" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="968.695652173913" y="933.9473830734967" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">25,338</text>
+<circle cx="991.7" cy="953.1" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="991.7391304347826" y="939.1098969933184" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,693</text>
+<circle cx="1014.8" cy="952.7" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1014.7826086956521" y="938.6616787305122" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,749</text>
+<circle cx="1037.8" cy="952.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1037.8260869565217" y="938.6056514476614" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,756</text>
+<circle cx="1060.9" cy="953.5" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1060.8695652173913" y="939.4620684855234" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,649</text>
+<circle cx="1083.9" cy="953.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1083.913043478261" y="939.5501113585747" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,638</text>
+<circle cx="1107.0" cy="955.4" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1106.9565217391305" y="941.375" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">24,410</text>
+<circle cx="1130.0" cy="939.6" r="4" fill="#150f23" stroke="#c2ef4e" stroke-width="2"/>
+<text x="1130.0" y="925.5673023385301" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="600" text-anchor="middle">26,385</text>
 <text x="70" y="984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="500" text-anchor="start">2026-10-29</text>
-<text x="1130" y="984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="500" text-anchor="end">2026-12-15</text>
-<text x="600.0" y="984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="400" text-anchor="middle">46 snapshots · first 2026-10-29</text>
+<text x="1130" y="984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="500" text-anchor="end">2026-12-16</text>
+<text x="600.0" y="984" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="400" text-anchor="middle">47 snapshots · first 2026-10-29</text>
 <line x1="48" y1="1042" x2="1152" y2="1042" stroke="#362d59"/>
 <text x="48" y="1066" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="400" text-anchor="start">generated from the warehouse marts · never hand-edited</text>
 <text x="1152" y="1066" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" fill="#bdb8c0" font-weight="400" text-anchor="end">snapshot: ATS boards, October 2026</text>
